@@ -11,6 +11,6 @@ Aplikacja w której po stworzeniu konta mamy możliwość dołączyć do grupy l
 grupa w której tylko twórca tej grupy może dodawać zadania i przyznawać za to punkty,
 grupa w której wszyscy członkowie grupy mogą dodawać zadania i przyznawać punkty,
 grupa w której konkretni uczestnicy mogą dodawać zadania i przyznawać punkty,
-grupa w której każdy może dodawać zadania do puli wraz z przedziałem punktowym, a następnie będzie można dokonać podziału zadań poprzez członków grupy.
+grupa w której każdy może dodawać zadania do puli wraz z przedziałem punktowym, a następnie będzie można dokonać podziału zadań przez członków grupy.
 Będzie możliwość dodawania zdjęć oraz tworzenia rankingów w danej grupie na podstawie zdobytych punktów.
 
