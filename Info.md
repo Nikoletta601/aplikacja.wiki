@@ -13,4 +13,5 @@ grupa w której wszyscy członkowie grupy mogą dodawać zadania i przyznawać p
 grupa w której konkretni uczestnicy mogą dodawać zadania i przyznawać punkty,
 grupa w której każdy może dodawać zadania do puli wraz z przedziałem punktowym, a następnie będzie można dokonać podziału zadań przez członków grupy.
 Będzie możliwość dodawania zdjęć oraz tworzenia rankingów w danej grupie na podstawie zdobytych punktów.
+Będą również istniały ogólne trofea, które będzie można odblokować w aplikacji.
 
